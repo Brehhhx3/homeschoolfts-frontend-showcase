@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A safe front-end showcase for a homeschool resource card.">
+    <title>Resource Card Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <p class="eyebrow">Front-end showcase</p>
+      <h1>A resource page that keeps the next step simple</h1>
+      <p class="intro">This code-only sample shows a responsive product card and an accessible success state. It does not process payment or collect information.</p>
+
+      <section class="resource-card" aria-labelledby="resource-title">
+        <div class="preview" aria-hidden="true">
+          <span>GRADES</span>
+          <strong>3–5</strong>
+          <small>Sample printable preview</small>
+        </div>
+        <div class="details">
+          <p class="tag">Printable activity</p>
+          <h2 id="resource-title">Math Practice Pack</h2>
+          <p>Short activities, simple materials, and room for students to explain their thinking.</p>
+          <ul>
+            <li>Clear grade range and format</li>
+            <li>Simple parent-facing language</li>
+            <li>Responsive layout for phones and desktops</li>
+          </ul>
+          <button class="primary-button" type="button" data-demo-action>See demo success state</button>
+          <p class="status" aria-live="polite" data-status></p>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
